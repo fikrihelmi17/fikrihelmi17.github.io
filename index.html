@@ -62,7 +62,8 @@
             </header>
             <div class="project-detail">
               <p>Built the API connecting Dicoding’s learning platform to Sprites microVMs. Set up CI to run unit, integration, and mutation tests and build Docker images for AMD64 and ARM64.</p>
-              <p>Configured networking and smoke tests for staging on Google Compute Engine. Monitored API health with Prometheus and Grafana and worked with the infrastructure team on the production rollout to Nomad on AWS.</p>
+              <p>Configured the staging VPC and firewall on Google Compute Engine and ran smoke tests there. Monitored API health with Prometheus and Grafana and worked with the infrastructure team on the production rollout to Nomad on AWS.</p>
+              <p>Sabak reached <strong>77 unique users as of December 2026</strong>.</p>
               <ul class="project-stack" role="list" aria-label="Technologies" translate="no"><li>TypeScript</li><li>GitHub Actions</li><li>Docker</li><li>Nomad</li></ul>
             </div>
           </article>
@@ -72,7 +73,8 @@
               <p class="project-area">Infrastructure &amp; recovery</p>
             </header>
             <div class="project-detail">
-              <p>Administered two Linux servers at Dicoding for internal tools and production services. Ran applications with Docker Compose, configured DNS and reverse proxies, routed traffic through Cloudflare Tunnel, and set up uptime alerts.</p>
+              <p>Operate two on-premises Linux servers at Dicoding for AI workloads, internal tools, and production services. Manage applications with Docker and Docker Compose, administer the servers over SSH, and configure DNS and reverse proxies. Route traffic through Cloudflare Tunnel to avoid exposing application ports directly.</p>
+              <p>Monitor service health with Prometheus and Grafana, set up Uptime Kuma alerts that go to Google Chat, and troubleshoot outages flagged by monitoring.</p>
               <p>Backed up services to Google Cloud Storage with restic. After an outage, restored internal n8n services and a production chatbot on another server.</p>
               <ul class="project-stack" role="list" aria-label="Technologies" translate="no"><li>Linux</li><li>Docker Compose</li><li>Cloudflare Tunnel</li><li>Uptime Kuma</li><li>restic</li></ul>
             </div>
@@ -89,7 +91,7 @@
           </article>
           <article class="work-row">
             <header>
-              <h3 translate="no">WhatsApp Business Aggregator</h3>
+              <h3 translate="no">WhatsApp Business Aggregator (WABA)</h3>
               <p class="project-area">Software &amp; cloud deployment</p>
             </header>
             <div class="project-detail">
@@ -114,7 +116,7 @@
             <div class="archive-group">
               <p class="archive-label">Additional projects</p>
               <ul>
-                <li><strong>AI CV Analyzer</strong> processed hundreds of CVs for candidate assessment at Pijak Career Fair.</li>
+                <li><strong>AI CV Analyzer</strong> used n8n to process hundreds of CVs for candidate assessment at Pijak Career Fair.</li>
                 <li><strong>Autograder Linux-1</strong> used Docker and Python to check Linux System Administration submissions for course reviewers.</li>
                 <li>WhatsApp Broadcast Automation</li>
                 <li>Weekly Planning & Accomplishment Sync</li>
@@ -154,15 +156,15 @@
           </article>
           <article class="timeline-item">
             <div class="timeline-date"><time datetime="2021-02">Feb 2021</time> — Present</div>
-            <div><h3>Instructor &amp; Master Trainer (Seasonal) · Dicoding Indonesia</h3><p>Designing curricula, learning materials, hands-on exercises, and delivering training for students, university learners, and working professionals.</p></div>
+            <div><h3>Instructor &amp; Master Trainer (Seasonal) · Dicoding Indonesia</h3><p>Design curricula, learning materials, and hands-on exercises. Deliver training in Linux, cloud, networking, DevOps, backend development, and AI for students, university learners, and working professionals. Coach instructors.</p></div>
           </article>
           <article class="timeline-item">
             <div class="timeline-date"><time datetime="2023-10">Oct 2023</time> — <time datetime="2025-09">Sep 2025</time></div>
-            <div><h3>Lead Curriculum Developer · Dicoding Indonesia</h3><p>Led the AI curriculum team and coordinated course development across cloud computing, DevOps, data science, and AI.</p></div>
+            <div><h3>Lead Curriculum Developer · Dicoding Indonesia</h3><p>Led the AI curriculum team and coordinated course development across cloud computing, DevOps, data science, and AI. Worked with internal stakeholders to coordinate delivery.</p></div>
           </article>
           <article class="timeline-item">
             <div class="timeline-date"><time datetime="2020-09">Sep 2020</time> — <time datetime="2023-10">Oct 2023</time></div>
-            <div><h3>Curriculum Developer · Dicoding Indonesia</h3><p>Developed courses in Linux administration, CI/CD, DevOps, networking, and cloud architecture. Used AWS and Google Cloud to build hands-on learning materials.</p></div>
+            <div><h3>Curriculum Developer · Dicoding Indonesia</h3><p>Developed courses in Linux administration, CI/CD, DevOps, networking, and cloud architecture. Used AWS and Google Cloud to build hands-on learning materials. Built a Docker and Python autograder to automate Linux System Administration submission checks for course reviewers.</p></div>
           </article>
           <article class="timeline-item">
             <div class="timeline-date"><time datetime="2018-10">Oct 2018</time> — <time datetime="2020-01">Jan 2020</time></div>
@@ -277,11 +279,11 @@
           </div>
           <div class="skill-group">
             <h3>Cloud, Orchestration &amp; Networking</h3>
-            <div class="skill-cloud"><span>AWS</span><span>Google Cloud</span><span>Terraform</span><span>Nomad</span><span>Kubernetes</span><span>DNS</span><span>SSH</span><span>Cloudflare Tunnel</span><span>Cloudflare Access</span></div>
+            <div class="skill-cloud"><span>AWS</span><span>Google Cloud</span><span>Terraform</span><span>Nomad</span><span>Kubernetes</span><span>DNS</span><span>SSH</span><span>Cloudflare Tunnel</span><span>Cloudflare Access</span><span>Cloudflare Workers</span></div>
           </div>
           <div class="skill-group">
             <h3>Observability &amp; Recovery</h3>
-            <div class="skill-cloud"><span>Prometheus</span><span>Grafana</span><span>Loki</span><span>Uptime Kuma</span><span>restic</span><span>Amazon S3</span></div>
+            <div class="skill-cloud"><span>Prometheus</span><span>Grafana</span><span>Loki</span><span>Uptime Kuma</span><span>restic</span><span>Amazon S3</span><span>Google Cloud Storage</span></div>
           </div>
           <div class="skill-group">
             <h3>Backend &amp; Automation</h3>
@@ -293,19 +295,34 @@
 
       <section class="section-wrap credentials section-block">
         <div class="credential-panel">
-          <h2>Certifications</h2>
+          <h2>Certifications &amp; credentials</h2>
           <div class="credential-list">
-            <div><p><strong>Professional Cloud Architect</strong><br /><span class="credential-meta">Google Cloud · Issued Oct 2023</span></p></div>
-            <div><p><strong>Solutions Architect Associate</strong><br /><span class="credential-meta">AWS · Issued May 2024</span></p></div>
-            <div><p><strong>SysOps Administrator Associate</strong><br /><span class="credential-meta">AWS · Issued Dec 2022</span></p></div>
-            <div><p><strong>AI Infrastructure and Operations</strong><br /><span class="credential-meta">NVIDIA-Certified Associate · Issued Dec 2024</span></p></div>
-            <div><p><strong>Linux Foundation Certified IT Associate</strong><br /><span class="credential-meta">The Linux Foundation · Issued Nov 2022</span></p></div>
+            <div>
+              <p><strong><a href="https://www.credly.com/badges/07ba9f4d-4106-484b-a45d-14ebd9b94fab">Professional Cloud Architect</a></strong><br />
+                <span class="credential-meta">Google Cloud · Issued Oct 2023 · Expired</span></p>
+            </div>
+            <div>
+              <p><strong><a href="https://www.credly.com/badges/c7c0ed04-0aeb-4e8f-a403-5077a0c0163b">Solutions Architect Associate</a></strong><br />
+                <span class="credential-meta">AWS · Issued May 2024</span></p>
+            </div>
+            <div>
+              <p><strong><a href="https://www.credly.com/badges/cb18d5fe-5013-4cd2-b644-df8ba329f3ce">SysOps Administrator Associate</a></strong><br />
+                <span class="credential-meta">AWS · Issued Dec 2022 · Expired</span></p>
+            </div>
+            <div>
+              <p><strong><a href="https://www.credly.com/badges/b8770a2f-1a2b-4f91-a8b2-0dacefee6740">AI Infrastructure and Operations</a></strong><br />
+                <span class="credential-meta">NVIDIA-Certified Associate · Issued Dec 2024 · Expired</span></p>
+            </div>
+            <div>
+              <p><strong><a href="https://www.credly.com/badges/253dc976-3283-424d-ba2b-626a31eba942">Linux Foundation Certified IT Associate (LFCA)</a></strong><br />
+                <span class="credential-meta">The Linux Foundation · Issued Nov 2022 · Expired</span></p>
+            </div>
             <div><p><strong>Cloud DevOps Engineer</strong><br /><span class="credential-meta">Udacity · Issued Oct 2022</span></p></div>
           </div>
         </div>
         <div class="education-panel">
           <h2>Education</h2>
-          <div class="education-item"><h3>Universitas Widyatama</h3><p>Bachelor’s in Informatics Engineering (S.Kom.) · 2017–2021</p></div>
+          <div class="education-item"><h3>Universitas Widyatama</h3><p>Bachelor’s in Informatics Engineering (S.Kom.) · 2017–2021 · GPA 3.57</p></div>
           <div class="education-item"><h3>SMKN 1 Katapang</h3><p>Computer and Network Engineering · 2014 — 2017</p></div>
         </div>
       </section>
