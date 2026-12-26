@@ -170,7 +170,7 @@ a, summary { touch-action: manipulation; -webkit-tap-highlight-color: #344eb229;
 .teaching-panel { max-width: 67ch; margin-top: 1.5rem; }
 .teaching-panel p + p { color: var(--muted); }
 
-.credentials { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 2.5rem 3rem; }
+.credentials { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
 .education-panel h2 { margin-bottom: 1.4rem; }
 .credential-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.4rem; margin-top: 1.4rem; }
 .credential-list > div, .education-item { padding: .9rem 0; border-top: 1px solid var(--line); }
@@ -180,10 +180,23 @@ a, summary { touch-action: manipulation; -webkit-tap-highlight-color: #344eb229;
 .contact-section p { max-width: 55ch; margin-top: .75rem; color: var(--muted); }
 .site-footer { padding-block: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .87rem; }
 
+@media (width > 880px) {
+  .credentials {
+    grid-template-columns: minmax(0, 1fr) 1.4rem minmax(0, 1fr) 3rem minmax(0, 1fr);
+    grid-auto-flow: row dense;
+    gap: 0;
+  }
+  .credential-panel, .credential-list, .education-panel { display: contents; }
+  .credentials h2 { grid-row: 1; margin-bottom: 1.4rem; }
+  .credential-panel h2 { grid-column: 1 / 4; }
+  .credential-list > div { grid-column: 1; }
+  .credential-list > div:nth-child(even) { grid-column: 3; }
+  .education-panel > * { grid-column: 5; }
+}
+
 @media (max-width: 880px) {
   .section-wrap { width: calc(100% - 3rem); }
   .hero { gap: 2rem; }
-  .credentials { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 680px) {
